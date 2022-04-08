@@ -1,8 +1,10 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li href="home.md">Home</li>
+      <li href="test.md">Test</li>
+      <ul>
+        <li href="abc/sub-page.md">sub-page</li>
     </ul>
 </li>
 </ul>
